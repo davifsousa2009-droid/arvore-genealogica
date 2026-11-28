@@ -1,0 +1,37 @@
+# Árvore Genealógica — Davi Felipe
+
+Entrega 06 da Etapa 1 de **Mundo do Trabalho** (SENAI).
+Faz parte do meu [portfólio](https://github.com/davifsousa2009-droid/portfolio).
+
+🔗 **Página publicada:** https://davifsousa2009-droid.github.io/arvore-genealogica/
+
+Minha família em três gerações, com a profissão de cada pessoa, no mesmo estilo
+de jogo e terminal do meu portfólio.
+
+| Geração | Quem | Profissão |
+|---------|------|-----------|
+| 1 · Avós | Vó Cira (avó materna) | Artista visual |
+| 1 · Avós | Vô Jorge (avô materno) | Chefe de segurança · BMG |
+| 1 · Avós | Vô Diogo (avô paterno) | Trabalhava nas fábricas |
+| 1 · Avós | Vó Francisca (avó paterna) | Trabalhava para o estado |
+| 2 · Pais | Mãe Cibelle | Policial civil |
+| 2 · Pais | Pai Bruno | Caminhoneiro |
+| 3 · Filhos | Gabriel Felipe (irmão) | Técnico em mecatrônica |
+| 3 · Filhos | Davi Felipe (eu) | Estudante de Técnico em Informática |
+
+## A página
+
+- **Tela de boot** e um terminal que "carrega" a família, no estilo do meu portfólio
+- **As gerações aparecem uma de cada vez**, e as linhas entre pais e filhos se desenham na tela,
+  com "pacotes de dados" correndo dos pais para os filhos
+- **Cursor personalizado:** uma mira que trava em volta do cartão quando o mouse passa por cima
+- **Cartões com efeito 3D**, luz que segue o mouse e um ícone em pixel art para cada profissão
+- **Ficha de personagem:** clicar em alguém abre a ficha, com geração, lado da família,
+  profissão e a **rota até mim** acesa em verde na árvore
+- **Barra de exploração:** ao abrir as 8 fichas, aparece a conquista "Árvore completa"
+- Eu sou o jogador **P1**; minha mãe é a **P2**, a mesma "Player 2" da minha capa do álbum
+- Teclado: `Enter` abre a ficha, `←` `→` passam de pessoa, `Esc` fecha
+- Funciona no celular (360 px), respeita a opção "reduzir movimento" e não carrega nada de fora:
+  a fonte pixel está embutida no próprio arquivo
+
+Tudo em um único `index.html`, com HTML, CSS e JavaScript, sem bibliotecas.

@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Politica de seguranca: a pagina nao carrega nada de fora -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0e1113">
+<title>Árvore Genealógica — Davi Felipe</title>
+<meta name="description" content="A árvore genealógica do Davi Felipe em três gerações, no estilo de jogo e terminal do seu portfólio.">
+<style>
+/* Fonte pixel embutida (Silkscreen, licenca OFL): nada e baixado de outro servidor */
+@font-face{font-family:"Silkscreen";src:url(data:font/woff2;base64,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) format("woff2");font-display:swap}
+
+/* ---------- paleta e medidas (as mesmas do portfolio) ---------- */
+:root{
+  --bg:#0e1113;           /* grafite: fundo */
+  --bg2:#151a1d;          /* grafite claro: cartoes */
+  --bg3:#1b2125;          /* grafite mais claro: detalhes */
+  --line:#2a3137;         /* bordas e ligacoes */
+  --muted:#8e979f;        /* texto apagado */
+  --text:#e7eaec;         /* texto principal */
+  --accent:#9fb0bd;       /* cinza-azulado: destaque do site */
+  --green:#4ade80;        /* verde terminal: o jogador 1 e as rotas */
+  --green-dim:rgba(74,222,128,.14);
+  --pixel:"Silkscreen",ui-monospace,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --r:14px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{min-height:100vh;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- fundo: grade + particulas + vinheta ---------- */
+#fundo{position:fixed;inset:0;z-index:-2;width:100%;height:100%}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 35%,transparent 0,rgba(14,17,19,.55) 60%,var(--bg) 100%),
+    linear-gradient(var(--bg2) 1px,transparent 1px) 0 0/32px 32px,
+    linear-gradient(90deg,var(--bg2) 1px,transparent 1px) 0 0/32px 32px;
+  opacity:.9}
+/* linhas de varredura bem leves, como tela antiga */
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;
+  background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.08) 2px 3px)}
+
+/* ---------- tela de boot ---------- */
+#boot{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+#boot.fim{opacity:0;visibility:hidden}
+.boot-box{width:min(440px,86vw);font-family:var(--mono);font-size:.85rem;color:var(--accent)}
+.boot-box .logo{font-family:var(--pixel);font-size:1.1rem;color:var(--text);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.boot-box .logo i{width:12px;height:12px;background:var(--green);animation:pisca 1s steps(1) infinite}
+.boot-box p{min-height:1.5em;white-space:pre}
+.barra{height:10px;border:1px solid var(--line);margin:16px 0 10px;padding:2px}
+.barra span{display:block;height:100%;width:0;background:var(--green);transition:width .15s linear}
+.boot-box small{color:var(--muted)}
+
+/* ---------- topo estilo HUD ---------- */
+header{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:16px;
+  padding:12px clamp(14px,4vw,40px);background:rgba(14,17,19,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--pixel);font-size:.88rem;letter-spacing:.04em;display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--green);display:inline-block;animation:pisca 1.2s steps(1) infinite}
+.xp{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--mono);font-size:.74rem;color:var(--muted);min-width:0}
+.xp-barra{width:min(220px,30vw);height:8px;border:1px solid var(--line);padding:1px}
+.xp-barra span{display:block;height:100%;width:0;background:var(--green);transition:width .5s var(--ease)}
+.xp b{color:var(--text)}
+.voltar{font-size:.82rem;color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:8px 12px;border-radius:999px;white-space:nowrap;transition:border-color .2s,color .2s}
+.voltar:hover{border-color:var(--accent);color:var(--text)}
+
+main{max-width:1200px;margin:0 auto;padding:clamp(30px,6vw,70px) clamp(14px,4vw,40px) 30px}
+
+/* ---------- abertura ---------- */
+.intro{text-align:center;margin-bottom:clamp(36px,6vw,64px)}
+.tag{font-family:var(--mono);font-size:.76rem;color:var(--muted);letter-spacing:.12em}
+h1{font-family:var(--pixel);font-weight:400;font-size:clamp(1.7rem,6vw,3.6rem);line-height:1.1;margin:14px 0 16px;letter-spacing:.02em}
+h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
+.sub{max-width:560px;margin:0 auto 22px;color:var(--accent);line-height:1.6;font-size:.98rem}
+.term{display:inline-block;text-align:left;font-family:var(--mono);font-size:.82rem;color:var(--accent);
+  background:rgba(21,26,29,.85);border:1px solid var(--line);border-radius:10px;padding:12px 16px;min-width:min(430px,100%)}
+.term p{min-height:1.45em;white-space:pre-wrap}
+.term .ok{color:var(--green)}
+.cursor-txt{display:inline-block;width:.6em;height:1em;background:var(--green);vertical-align:-2px;animation:pisca 1s steps(1) infinite}
+.hud{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hud div{font-family:var(--mono);font-size:.76rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:rgba(21,26,29,.85)}
+.hud b{color:var(--text);font-weight:600}
+
+/* ---------- a arvore ---------- */
+.arvore{position:relative;display:grid;grid-template-columns:repeat(4,1fr);column-gap:clamp(12px,2.2vw,26px);row-gap:clamp(70px,9vw,104px);
+  grid-template-areas:
+    "cira jorge diogo francisca"
+    "mae mae pai pai"
+    ". gabriel davi .";
+  padding-top:34px}
+.ligacoes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ligacoes path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ligacoes .base{stroke:var(--line);stroke-width:2;transition:stroke .35s,opacity .35s}
+/* "pacotes de dados" correndo dos pais para os filhos */
+.ligacoes .fluxo{stroke:var(--accent);stroke-width:2.5;stroke-dasharray:3 26;opacity:0;animation:fluxo 1.6s linear infinite;transition:opacity .6s,stroke .35s}
+.arvore.pronta .ligacoes .fluxo{opacity:.55}
+.ligacoes .rota{stroke:var(--green)!important;opacity:1!important}
+.arvore.focando .ligacoes path:not(.rota){opacity:.12}
+.ligacoes .fluxo.rota{stroke-width:3;filter:drop-shadow(0 0 4px rgba(74,222,128,.8))}
+
+/* rotulos das geracoes, como etiquetas de HUD */
+.geracao{position:absolute;left:0;right:0;display:flex;align-items:center;gap:12px;font-family:var(--pixel);font-size:.68rem;color:var(--muted);letter-spacing:.08em;pointer-events:none}
+.geracao::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.geracao b{color:var(--green);font-weight:400}
+
+/* ---------- cartao de cada personagem ---------- */
+.no{position:relative;z-index:1;align-self:start;perspective:900px;scroll-margin-top:84px}
+.no .card{position:relative;display:block;width:100%;text-align:center;background:linear-gradient(180deg,rgba(27,33,37,.96),rgba(21,26,29,.96));
+  border:1px solid var(--line);border-radius:var(--r);padding:18px 14px 16px;overflow:hidden;
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transform-style:preserve-3d;
+  transition:transform .2s ease-out,border-color .3s,box-shadow .3s,opacity .35s}
+/* luz que acompanha o mouse */
+.no .card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(159,176,189,.16),transparent 60%)}
+/* faixa de varredura no hover */
+.no .card::after{content:"";position:absolute;left:0;right:0;top:-40%;height:40%;pointer-events:none;opacity:0;
+  background:linear-gradient(180deg,transparent,rgba(74,222,128,.10),transparent)}
+.no .card:hover,.no.ativo .card{--ty:-5px;border-color:var(--accent);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.no .card:hover::before,.no.ativo .card::before{opacity:1}
+.no .card:hover::after{opacity:1;animation:varre 1.1s var(--ease)}
+.no.ativo .card{border-color:var(--green);box-shadow:0 0 0 1px rgba(74,222,128,.35),0 18px 44px rgba(0,0,0,.5)}
+.arvore.focando .no:not(.na-rota) .card{opacity:.32}
+
+.no .topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.lv{font-family:var(--pixel);font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.selo{font-family:var(--pixel);font-size:.6rem;padding:2px 6px;border-radius:4px;border:1px solid currentColor;color:var(--accent)}
+.retrato{width:64px;height:64px;margin:0 auto 12px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;
+  background:radial-gradient(circle at 50% 40%,var(--bg3),var(--bg2));color:var(--accent);transition:transform .3s var(--ease),border-color .3s}
+.retrato svg{width:40px;height:40px;shape-rendering:crispEdges;overflow:visible}
+.retrato .a{fill:currentColor}
+.retrato .b{fill:var(--green)}
+.no .card:hover .retrato{transform:translateZ(30px) scale(1.06);border-color:var(--accent)}
+.papel{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.no .nome{display:block;font-family:var(--pixel);font-weight:400;font-size:clamp(.92rem,1.6vw,1.12rem);margin:7px 0 6px;line-height:1.25}
+.prof{display:block;font-size:.84rem;color:var(--accent);line-height:1.35}
+.abrir{display:block;margin-top:12px;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.06em;transition:color .2s}
+.no .card:hover .abrir{color:var(--green)}
+.no.visto .card .lv{border-color:rgba(74,222,128,.5);color:var(--green)}
+
+/* o jogador 1 (eu) */
+.no.eu .card{border-color:var(--green);box-shadow:0 0 0 1px rgba(74,222,128,.25),0 0 34px rgba(74,222,128,.14)}
+.no.eu .nome{color:var(--green)}
+.no.eu .selo{color:var(--green)}
+.no.eu .retrato{border-color:rgba(74,222,128,.5);color:var(--green)}
+.no.eu.entrou .card{animation:brilho 2.6s ease-in-out 2}
+
+/* posicoes na grade */
+#cira{grid-area:cira}#jorge{grid-area:jorge}#diogo{grid-area:diogo}#francisca{grid-area:francisca}
+#mae{grid-area:mae;width:min(100%,290px);justify-self:center}
+#pai{grid-area:pai;width:min(100%,290px);justify-self:center}
+#gabriel{grid-area:gabriel}#davi{grid-area:davi}
+
+/* ---------- entrada: o cartao "materializa" ---------- */
+.js .no{opacity:0}
+.js .no.entrou{opacity:1;animation:materializa .7s var(--ease) both}
+.js .geracao{opacity:0;transform:translateX(-10px);transition:opacity .5s,transform .5s var(--ease)}
+.js .geracao.entrou{opacity:1;transform:none}
+
+/* ---------- ficha do personagem ---------- */
+#ficha{position:fixed;z-index:50;top:76px;right:clamp(12px,2vw,24px);bottom:20px;width:min(380px,calc(100vw - 24px));
+  background:rgba(21,26,29,.97);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.6);
+  display:flex;flex-direction:column;transform:translateX(calc(100% + 40px));transition:transform .45s var(--ease);overflow:hidden}
+#ficha.aberta{transform:none}
+#ficha::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--green),var(--accent))}
+.f-topo{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line);font-family:var(--pixel);font-size:.7rem;color:var(--muted);letter-spacing:.08em}
+.f-fechar{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;transition:border-color .2s,color .2s}
+.f-fechar:hover{border-color:var(--accent);color:var(--text)}
+.f-corpo{padding:22px 18px 24px;overflow-y:auto}
+.f-cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.f-cab .retrato{width:84px;height:84px;margin:0;flex:none}
+.f-cab .retrato svg{width:54px;height:54px}
+.f-cab h2{font-family:var(--pixel);font-weight:400;font-size:1.25rem;line-height:1.2;margin:6px 0 4px}
+.f-cab .prof{font-size:.9rem}
+.f-dados{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:20px}
+.f-dados div{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;background:var(--bg2);font-size:.85rem}
+.f-dados dt{color:var(--muted);font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.f-dados dd{text-align:right}
+.f-sec{font-family:var(--pixel);font-size:.66rem;color:var(--muted);letter-spacing:.08em;margin:18px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.8rem;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg3);transition:border-color .2s,color .2s}
+.chip:hover{border-color:var(--green);color:var(--green)}
+.rota-txt{font-family:var(--mono);font-size:.8rem;line-height:1.9;color:var(--accent);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.rota-txt b{color:var(--green);font-weight:400}
+.f-nav{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--line)}
+.f-nav button{flex:1;font-family:var(--mono);font-size:.76rem;padding:9px;border:1px solid var(--line);border-radius:8px;transition:border-color .2s,color .2s}
+.f-nav button:hover{border-color:var(--accent);color:var(--text)}
+
+/* ---------- conquista ---------- */
+#conquista{position:fixed;z-index:70;left:50%;bottom:24px;transform:translate(-50%,140%);display:flex;gap:14px;align-items:center;
+  background:var(--bg2);border:1px solid var(--green);border-radius:12px;padding:12px 18px;box-shadow:0 0 40px rgba(74,222,128,.25);transition:transform .5s var(--ease)}
+#conquista.mostra{transform:translate(-50%,0)}
+#conquista .ic{font-family:var(--pixel);color:var(--bg);background:var(--green);width:34px;height:34px;display:grid;place-items:center;border-radius:6px}
+#conquista small{display:block;font-family:var(--mono);font-size:.68rem;color:var(--green);letter-spacing:.1em}
+#conquista strong{font-family:var(--pixel);font-weight:400;font-size:.9rem}
+
+/* ---------- legenda e rodape ---------- */
+.dica{margin-top:54px;text-align:center;font-size:.85rem;color:var(--muted);line-height:1.8}
+kbd{font-family:var(--mono);font-size:.76rem;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--text);background:var(--bg2)}
+footer{border-top:1px solid var(--line);padding:22px clamp(16px,4vw,40px);text-align:center;font-size:.82rem;color:var(--muted)}
+footer a{color:var(--accent)}
+
+/* ---------- cursor personalizado (so em mouse/trackpad) ---------- */
+html.cur,html.cur *{cursor:none!important}
+.cur-ponto,.cur-mira{position:fixed;left:0;top:0;pointer-events:none;z-index:120;will-change:transform;transition:opacity .2s}
+.cur-ponto{width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff;mix-blend-mode:difference;border-radius:1px}
+.cur-mira{mix-blend-mode:difference}
+.cur-mira i{position:absolute;width:8px;height:8px;border:2px solid #fff;transition:border-color .2s}
+.cur-mira i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+.cur-mira i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+.cur-mira i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+.cur-mira i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.cur-mira.travada{mix-blend-mode:normal}
+.cur-mira.travada i{border-color:var(--green)}
+.cur-mira.press i{border-color:var(--accent)}
+.cur-rotulo{position:absolute;left:0;top:100%;margin-top:8px;white-space:nowrap;font-family:var(--pixel);font-size:.58rem;letter-spacing:.08em;color:var(--green);opacity:0;transition:opacity .2s}
+.cur-mira.travada .cur-rotulo{opacity:1}
+.cur-ponto.some,.cur-mira.some{opacity:0}
+@media (forced-colors:active){html.cur,html.cur *{cursor:auto!important}.cur-ponto,.cur-mira{display:none}}
+
+/* ---------- animacoes ---------- */
+@keyframes pisca{50%{opacity:0}}
+@keyframes fluxo{to{stroke-dashoffset:-29}}
+@keyframes varre{from{top:-40%}to{top:110%}}
+@keyframes materializa{
+  0%{opacity:0;transform:translateY(16px) scale(.96);filter:brightness(2.2) saturate(0);clip-path:inset(0 0 100% 0)}
+  60%{filter:brightness(1.3) saturate(.6);clip-path:inset(0 0 0 0)}
+  100%{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}}
+@keyframes brilho{0%,100%{box-shadow:0 0 0 1px rgba(74,222,128,.25),0 0 34px rgba(74,222,128,.14)}50%{box-shadow:0 0 0 1px rgba(74,222,128,.7),0 0 60px rgba(74,222,128,.38)}}
+
+/* ---------- celular: cada lado da familia em bloco, ficha embaixo ---------- */
+@media (max-width:700px){
+  .arvore{grid-template-columns:1fr 1fr;row-gap:58px;
+    grid-template-areas:
+      "cira jorge"
+      "mae mae"
+      "diogo francisca"
+      "pai pai"
+      "gabriel davi"}
+  .no .card{padding:14px 10px 14px}
+  .retrato{width:54px;height:54px}
+  .retrato svg{width:34px;height:34px}
+  .xp .rot{display:none}
+  .geracao{display:none}
+  .voltar span{display:none}
+  #ficha{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:78vh;transform:translateY(calc(100% + 30px))}
+}
+@media (max-width:420px){
+  .brand span{display:none}
+}
+
+/* ---------- quem pediu menos movimento ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .no,.js .geracao{opacity:1;transform:none}
+  #boot{display:none}
+  body::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<canvas id="fundo" aria-hidden="true"></canvas>
+
+<!-- Tela de boot: some sozinha ou com qualquer tecla/clique -->
+<div id="boot" aria-hidden="true">
+  <div class="boot-box">
+    <div class="logo"><i></i>DAVI_OS</div>
+    <p id="b1"></p><p id="b2"></p><p id="b3"></p>
+    <div class="barra"><span id="bBarra"></span></div>
+    <small>clique ou aperte qualquer tecla para pular</small>
+  </div>
+</div>
+
+<!-- cursor personalizado -->
+<div class="cur-ponto some" id="curPonto" aria-hidden="true"></div>
+<div class="cur-mira some" id="curMira" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="cur-rotulo">[ ver ficha ]</span></div>
+
+<header>
+  <a class="brand" href="https://davifsousa2009-droid.github.io/portfolio/"><i aria-hidden="true"></i><span>Davi Felipe</span></a>
+  <div class="xp" aria-live="polite">
+    <span class="rot">EXPLORADO</span>
+    <div class="xp-barra" aria-hidden="true"><span id="xpBarra"></span></div>
+    <span><b id="xpNum">0</b>/8</span>
+  </div>
+  <a class="voltar" href="https://davifsousa2009-droid.github.io/portfolio/">← <span>Voltar ao portfólio</span></a>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="titulo">
+    <p class="tag">MUNDO DO TRABALHO · ENTREGA 06</p>
+    <h1 id="titulo">Árvore <span class="verde" id="tituloVerde">Genealógica</span></h1>
+    <p class="sub">Três gerações da minha família e o trabalho de cada um. Clique em alguém para abrir a ficha e ver a ligação até mim.</p>
+    <div class="term" aria-hidden="true"><p id="l1"></p><p id="l2"></p><p id="l3"></p></div>
+    <div class="hud" aria-label="Resumo da família">
+      <div><b>8</b> personagens</div>
+      <div><b>3</b> gerações</div>
+      <div><b>8</b> profissões</div>
+    </div>
+  </section>
+
+  <section class="arvore" id="arvore" aria-label="Árvore genealógica em três gerações">
+    <svg class="ligacoes" id="ligacoes" aria-hidden="true"></svg>
+    <span class="geracao" data-ger="1"><b>GEN.01</b> · Avós</span>
+    <span class="geracao" data-ger="2"><b>GEN.02</b> · Pais</span>
+    <span class="geracao" data-ger="3"><b>GEN.03</b> · Filhos</span>
+    <!-- os cartoes sao montados pelo script a partir da lista "pessoas" -->
+  </section>
+
+  <p class="dica">
+    <kbd>Clique</kbd> ou <kbd>Enter</kbd> abre a ficha ·
+    <kbd>←</kbd> <kbd>→</kbd> passam de pessoa na ficha ·
+    <kbd>Esc</kbd> fecha
+  </p>
+</main>
+
+<!-- Ficha do personagem -->
+<aside id="ficha" aria-labelledby="fNome" aria-hidden="true">
+  <div class="f-topo"><span id="fGer">FICHA</span><button class="f-fechar" id="fFechar" aria-label="Fechar ficha">✕</button></div>
+  <div class="f-corpo">
+    <div class="f-cab">
+      <div class="retrato" id="fRetrato"></div>
+      <div><p class="papel" id="fPapel"></p><h2 id="fNome"></h2><p class="prof" id="fProf"></p></div>
+    </div>
+    <dl class="f-dados" id="fDados"></dl>
+    <p class="f-sec">ROTA ATÉ O P1</p>
+    <p class="rota-txt" id="fRota"></p>
+    <p class="f-sec" id="fSecPais">PAIS NA ÁRVORE</p>
+    <div class="chips" id="fPais"></div>
+    <p class="f-sec" id="fSecFilhos">FILHOS NA ÁRVORE</p>
+    <div class="chips" id="fFilhos"></div>
+  </div>
+  <div class="f-nav"><button id="fAnt">← anterior</button><button id="fProx">próximo →</button></div>
+</aside>
+
+<div id="conquista" role="status" aria-live="polite">
+  <span class="ic">★</span>
+  <div><small>CONQUISTA DESBLOQUEADA</small><strong>Árvore completa · 8/8</strong></div>
+</div>
+
+<footer>
+  Davi Felipe · Varginha (MG) · Parte do meu <a href="https://github.com/davifsousa2009-droid/portfolio">portfólio</a>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+  document.documentElement.classList.add('js');
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const $ = id => document.getElementById(id);
+
+  /* ---------- icones em pixel art (10 colunas): # = cor do cartao, @ = verde ---------- */
+  const ICONES = {
+    paleta: ['..######..','.#......#.','#.@..@...#','#........#','#.@...##.#','#....#..#.','#.@..#.#..','.#....#...','..####....'],
+    escudo: ['##########','#........#','#...@@...#','#..@@@@..#','#...@@...#','#........#','.#......#.','..#....#..','...####...'],
+    fabrica: ['#.........','#.#.......','#.#..#..#.','###.##.##.','##########','#@@#@@#@@#','##########','#@@#@@#@@#','##########'],
+    governo: ['....##....','..##..##..','##########','.#.#..#.#.','.#.#..#.#.','.#.#..#.#.','.#.#..#.#.','##########','##########'],
+    distintivo: ['....@@....','....@@....','@@@@@@@@@@','.@@@@@@@@.','..@@@@@@..','..@@@@@@..','.@@@..@@@.','.@@....@@.','@@......@@'],
+    caminhao: ['..........','######....','#....#....','#....###..','#....#..#.','#....#..##','##########','.@@....@@.','.@@....@@.'],
+    engrenagem: ['...#..#...','..######..','.##....##.','##..@@..##','.#.@..@.#.','.#.@..@.#.','##..@@..##','.##....##.','..######..','...#..#...'],
+    terminal: ['##########','#........#','#.@......#','#..@.....#','#.@..@@@.#','#........#','##########','....##....','..######..'],
+  };
+  function icone(nome) {
+    const g = ICONES[nome], h = g.length;
+    let r = '';
+    g.forEach((linha, y) => [...linha].forEach((c, x) => {
+      if (c !== '.') r += `<rect x="${x}" y="${y + (10 - h) / 2}" width="1.02" height="1.02" class="${c === '@' ? 'b' : 'a'}"/>`;
+    }));
+    return `<svg viewBox="0 0 10 10" aria-hidden="true">${r}</svg>`;
+  }
+
+  /* ---------- a familia (nomes e profissoes informados pelo Davi) ---------- */
+  const pessoas = [
+    { id: 'cira',      ger: 1, lado: 'Materno', papel: 'Avó materna', nome: 'Vó Cira',       prof: 'Artista visual',              icone: 'paleta' },
+    { id: 'jorge',     ger: 1, lado: 'Materno', papel: 'Avô materno', nome: 'Vô Jorge',      prof: 'Chefe de segurança · BMG',    icone: 'escudo' },
+    { id: 'diogo',     ger: 1, lado: 'Paterno', papel: 'Avô paterno', nome: 'Vô Diogo',      prof: 'Trabalhava nas fábricas',     icone: 'fabrica' },
+    { id: 'francisca', ger: 1, lado: 'Paterno', papel: 'Avó paterna', nome: 'Vó Francisca',  prof: 'Trabalhava para o estado',    icone: 'governo' },
+    { id: 'mae',       ger: 2, lado: 'Materno', papel: 'Mãe',         nome: 'Mãe Cibelle',   prof: 'Policial civil',              icone: 'distintivo', selo: 'P2', seloTitulo: 'A Player 2 da minha capa do álbum' },
+    { id: 'pai',       ger: 2, lado: 'Paterno', papel: 'Pai',         nome: 'Pai Bruno',     prof: 'Caminhoneiro',                icone: 'caminhao' },
+    { id: 'gabriel',   ger: 3, lado: '—',       papel: 'Irmão',       nome: 'Gabriel Felipe', prof: 'Técnico em mecatrônica',     icone: 'engrenagem' },
+    { id: 'davi',      ger: 3, lado: '—',       papel: 'Eu',          nome: 'Davi Felipe',   prof: 'Estudante de Técnico em Informática', icone: 'terminal', selo: 'P1', seloTitulo: 'Jogador 1: eu' },
+  ];
+  const porId = Object.fromEntries(pessoas.map(p => [p.id, p]));
+  const GERACAO = { 1: 'Avós', 2: 'Pais', 3: 'Filhos' };
+
+  /* quem e filho de quem */
+  const familias = [
+    { pais: ['cira', 'jorge'], filhos: ['mae'] },
+    { pais: ['diogo', 'francisca'], filhos: ['pai'] },
+    { pais: ['mae', 'pai'], filhos: ['gabriel', 'davi'] },
+  ];
+  const paisDe = {}, filhosDe = {};
+  familias.forEach(f => f.filhos.forEach(c => f.pais.forEach(p => {
+    (paisDe[c] ||= []).push(p);
+    (filhosDe[p] ||= []).push(c);
+  })));
+
+  /* ---------- monta os cartoes ---------- */
+  const arvore = $('arvore'), svg = $('ligacoes');
+  pessoas.forEach(p => {
+    const el = document.createElement('article');
+    el.className = 'no' + (p.id === 'davi' ? ' eu' : '');
+    el.id = p.id;
+    el.dataset.ger = p.ger;
+    el.innerHTML = `
+      <button class="card" type="button" aria-label="Abrir ficha de ${p.nome}, ${p.papel.toLowerCase()}, ${p.prof}">
+        <span class="topo"><span class="lv">LV.0${p.ger}</span>${p.selo ? `<span class="selo" title="${p.seloTitulo}">${p.selo}</span>` : ''}</span>
+        <span class="retrato">${icone(p.icone)}</span>
+        <span class="papel">${p.papel}</span>
+        <span class="nome" role="heading" aria-level="3">${p.nome}</span>
+        <span class="prof">${p.prof}</span>
+        <span class="abrir">[ ver ficha ]</span>
+      </button>`;
+    arvore.appendChild(el);
+  });
+
+  /* ---------- desenha as ligacoes (uma por pai -> filho) ---------- */
+  const ns = 'http://www.w3.org/2000/svg';
+  const pos = el => ({ x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight, cx: el.offsetLeft + el.offsetWidth / 2 });
+  function linha(d, de, para) {
+    ['base', 'fluxo'].forEach(tipo => {
+      const p = document.createElementNS(ns, 'path');
+      p.setAttribute('d', d);
+      p.setAttribute('class', tipo);
+      p.dataset.de = de; p.dataset.para = para;
+      svg.appendChild(p);
+    });
+  }
+  function desenhar() {
+    svg.innerHTML = '';
+    const celular = innerWidth <= 700;
+    familias.forEach(f => {
+      const filhos = f.filhos.map(id => pos($(id)));
+      if (f.filhos.length === 1) {
+        const c = filhos[0];
+        f.pais.forEach(id => {
+          const p = pos($(id)), y0 = p.y + p.h, meio = (y0 + c.y) / 2;
+          linha(`M${p.cx} ${y0} C${p.cx} ${meio} ${c.cx} ${meio} ${c.cx} ${c.y}`, id, f.filhos[0]);
+        });
+      } else {
+        const topo = Math.min(...filhos.map(c => c.y));
+        const jx = (filhos[0].cx + filhos[1].cx) / 2, jy = topo - 30;
+        f.pais.forEach(id => {
+          const p = pos($(id)), y0 = p.y + p.h;
+          f.filhos.forEach((cid, i) => {
+            const c = filhos[i];
+            let d;
+            if (celular && id === 'mae') {
+              /* no celular a mae fica mais acima: a linha desce pela lateral */
+              d = `M${p.x} ${p.y + p.h / 2} H4 V${jy} H${jx} V${jy + 12} H${c.cx} V${c.y}`;
+            } else {
+              const yBarra = celular ? jy : y0 + (jy - y0) / 2;
+              d = `M${p.cx} ${y0} V${yBarra} H${jx} V${jy + 12} H${c.cx} V${c.y}`;
+            }
+            linha(d, id, cid);
+          });
+        });
+      }
+    });
+    rotulos();
+    marcarRota();
+  }
+  function rotulos() {
+    [1, 2, 3].forEach(g => {
+      const primeiro = document.querySelector(`.no[data-ger="${g}"]`);
+      document.querySelector(`.geracao[data-ger="${g}"]`).style.top = (pos(primeiro).y - 28) + 'px';
+    });
+  }
+
+  /* ---------- rota de qualquer pessoa ate o P1 ---------- */
+  function caminhoAteDavi(id) {
+    if (id === 'davi') return ['davi'];
+    if (id === 'gabriel') return null;
+    for (const filho of (filhosDe[id] || [])) {
+      const resto = caminhoAteDavi(filho);
+      if (resto) return [id, ...resto];
+    }
+    return null;
+  }
+  function arestasDaRota(id) {
+    /* devolve pares "pai>filho" que ficam acesos */
+    const set = new Set(), nos = new Set([id]);
+    if (id === 'davi') {
+      /* o P1 acende todos os ancestrais */
+      const sobe = c => (paisDe[c] || []).forEach(p => { set.add(p + '>' + c); nos.add(p); sobe(p); });
+      sobe('davi');
+    } else if (id === 'gabriel') {
+      ['mae', 'pai'].forEach(p => { set.add(p + '>gabriel'); set.add(p + '>davi'); nos.add(p); });
+      nos.add('davi');
+    } else {
+      const c = caminhoAteDavi(id) || [];
+      c.forEach((n, i) => { nos.add(n); if (i) set.add(c[i - 1] + '>' + n); });
+    }
+    return { set, nos };
+  }
+
+  /* ---------- ficha ---------- */
+  let ativo = null;
+  const vistos = new Set();
+  const ficha = $('ficha');
+  const ordem = pessoas.map(p => p.id);
+
+  function marcarRota() {
+    const r = ativo ? arestasDaRota(ativo) : { set: new Set(), nos: new Set() };
+    arvore.classList.toggle('focando', !!ativo);
+    svg.querySelectorAll('path').forEach(p => p.classList.toggle('rota', r.set.has(p.dataset.de + '>' + p.dataset.para)));
+    document.querySelectorAll('.no').forEach(n => {
+      n.classList.toggle('ativo', n.id === ativo);
+      n.classList.toggle('na-rota', r.nos.has(n.id));
+    });
+  }
+
+  function textoRota(id) {
+    const p = porId[id];
+    if (id === 'davi') return '<b>Você está aqui.</b> As linhas acesas mostram todos os seus antepassados na árvore.';
+    if (id === 'gabriel') return `${p.nome} → mesmos pais (<b>Mãe Cibelle</b> e <b>Pai Bruno</b>) → <b>você</b>. Irmão: mesma geração.`;
+    const c = caminhoAteDavi(id).map(n => n === 'davi' ? '<b>você</b>' : porId[n].nome);
+    const dist = c.length - 1;
+    return c.join(' → ') + `<br><span style="color:var(--muted)">${dist} ${dist === 1 ? 'geração' : 'gerações'} acima de você</span>`;
+  }
+
+  function chips(alvo, ids, secao) {
+    alvo.innerHTML = '';
+    secao.hidden = alvo.hidden = !ids.length;
+    ids.forEach(id => {
+      const b = document.createElement('button');
+      b.className = 'chip'; b.type = 'button'; b.textContent = porId[id].nome;
+      b.addEventListener('click', () => abrir(id));
+      alvo.appendChild(b);
+    });
+  }
+
+  function abrir(id) {
+    const p = porId[id];
+    ativo = id;
+    $('fGer').textContent = `FICHA · GEN.0${p.ger} · ${GERACAO[p.ger].toUpperCase()}`;
+    $('fRetrato').innerHTML = icone(p.icone);
+    $('fRetrato').style.color = id === 'davi' ? 'var(--green)' : '';
+    $('fPapel').textContent = p.papel;
+    $('fNome').textContent = p.nome;
+    $('fProf').textContent = p.prof;
+    $('fDados').innerHTML = [
+      ['Geração', `${p.ger} · ${GERACAO[p.ger]}`],
+      ['Lado', p.lado],
+      ['Profissão', p.prof],
+    ].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+    $('fRota').innerHTML = textoRota(id);
+    chips($('fPais'), paisDe[id] || [], $('fSecPais'));
+    chips($('fFilhos'), filhosDe[id] || [], $('fSecFilhos'));
+    ficha.classList.add('aberta');
+    ficha.setAttribute('aria-hidden', 'false');
+    marcarRota();
+    registrarVisita(id);
+    /* no celular, leva o cartao para a parte de cima da tela */
+    if (innerWidth <= 700) $(id).scrollIntoView({ block: 'start', behavior: reduz ? 'auto' : 'smooth' });
+  }
+  function fechar() {
+    const antes = ativo;
+    ativo = null;
+    ficha.classList.remove('aberta');
+    ficha.setAttribute('aria-hidden', 'true');
+    marcarRota();
+    if (antes) $(antes).querySelector('.card').focus({ preventScroll: true });
+  }
+  function passo(d) {
+    const i = ordem.indexOf(ativo ?? 'davi');
+    abrir(ordem[(i + d + ordem.length) % ordem.length]);
+  }
+
+  $('fFechar').addEventListener('click', fechar);
+  $('fAnt').addEventListener('click', () => passo(-1));
+  $('fProx').addEventListener('click', () => passo(1));
+  arvore.addEventListener('click', e => {
+    const no = e.target.closest('.no');
+    if (no) ativo === no.id ? fechar() : abrir(no.id);
+  });
+  addEventListener('keydown', e => {
+    if (!ativo) return;
+    if (e.key === 'Escape') fechar();
+    if (e.key === 'ArrowRight') passo(1);
+    if (e.key === 'ArrowLeft') passo(-1);
+  });
+
+  /* ---------- exploracao e conquista ---------- */
+  function registrarVisita(id) {
+    if (vistos.has(id)) return;
+    vistos.add(id);
+    $(id).classList.add('visto');
+    $('xpNum').textContent = vistos.size;
+    $('xpBarra').style.width = (vistos.size / pessoas.length * 100) + '%';
+    if (vistos.size === pessoas.length) {
+      const c = $('conquista');
+      c.classList.add('mostra');
+      setTimeout(() => c.classList.remove('mostra'), 4200);
+    }
+  }
+
+  /* ---------- tilt 3D + luz seguindo o mouse ---------- */
+  if (fino && !reduz) {
+    document.querySelectorAll('.no .card').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        card.style.setProperty('--mx', x * 100 + '%');
+        card.style.setProperty('--my', y * 100 + '%');
+        card.style.setProperty('--rx', ((0.5 - y) * 12).toFixed(2) + 'deg');
+        card.style.setProperty('--ry', ((x - 0.5) * 14).toFixed(2) + 'deg');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.style.setProperty('--rx', '0deg');
+        card.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
+
+  /* ---------- cursor personalizado: mira que trava nos cartoes ---------- */
+  if (fino) {
+    document.documentElement.classList.add('cur');
+    const ponto = $('curPonto'), mira = $('curMira');
+    let mx = -100, my = -100, rx = -100, ry = -100, rw = 28, rh = 28, alvo = null, rodando = false;
+    addEventListener('pointermove', e => {
+      mx = e.clientX; my = e.clientY;
+      ponto.classList.remove('some'); mira.classList.remove('some');
+      if (!rodando) { rodando = true; requestAnimationFrame(loop); }
+    }, { passive: true });
+    document.addEventListener('mouseout', e => { if (!e.relatedTarget) { ponto.classList.add('some'); mira.classList.add('some'); } });
+    addEventListener('pointerdown', () => mira.classList.add('press'));
+    addEventListener('pointerup', () => mira.classList.remove('press'));
+    document.addEventListener('pointerover', e => {
+      const card = e.target.closest('.no .card');
+      alvo = card || e.target.closest('a, button');
+      mira.classList.toggle('travada', !!card);
+      if (!rodando) { rodando = true; requestAnimationFrame(loop); }
+    });
+    addEventListener('scroll', () => { if (!rodando) { rodando = true; requestAnimationFrame(loop); } }, { passive: true });
+    function loop() {
+      const k = reduz ? 1 : .2;
+      let tx = mx, ty = my, tw = 28, th = 28;
+      if (alvo && alvo.isConnected) {
+        const r = alvo.getBoundingClientRect();
+        const folga = alvo.classList.contains('card') ? 14 : 10;
+        tx = r.left + r.width / 2; ty = r.top + r.height / 2; tw = r.width + folga; th = r.height + folga;
+      }
+      rx += (tx - rx) * k; ry += (ty - ry) * k; rw += (tw - rw) * k; rh += (th - rh) * k;
+      ponto.style.transform = `translate(${mx}px,${my}px)`;
+      mira.style.width = rw + 'px'; mira.style.height = rh + 'px';
+      mira.style.transform = `translate(${rx - rw / 2}px,${ry - rh / 2}px)`;
+      const parado = Math.abs(tx - rx) < .3 && Math.abs(ty - ry) < .3 && Math.abs(tw - rw) < .3 && Math.abs(th - rh) < .3;
+      if (parado) rodando = false; else requestAnimationFrame(loop);
+    }
+  }
+
+  /* ---------- fundo: particulas de dados subindo devagar ---------- */
+  (function fundo() {
+    const cv = $('fundo'), ctx = cv.getContext('2d');
+    let W, H, dpr, pts = [], px = 0, py = 0;
+    function medir() {
+      dpr = Math.min(devicePixelRatio || 1, 2);
+      W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
+      const n = Math.round(Math.min(90, innerWidth / 16));
+      pts = Array.from({ length: n }, () => ({
+        x: Math.random() * W, y: Math.random() * H,
+        v: (.15 + Math.random() * .45) * dpr, s: Math.random() < .2 ? 2 : 1,
+        z: .3 + Math.random() * .7, verde: Math.random() < .12,
+      }));
+    }
+    function quadro() {
+      ctx.clearRect(0, 0, W, H);
+      for (const p of pts) {
+        if (!reduz) { p.y -= p.v; if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; } }
+        const x = p.x + px * p.z * 18 * dpr, y = p.y + py * p.z * 18 * dpr;
+        ctx.fillStyle = p.verde ? `rgba(74,222,128,${.35 * p.z})` : `rgba(159,176,189,${.28 * p.z})`;
+        const t = p.s * 2 * dpr;
+        ctx.fillRect(Math.round(x), Math.round(y), t, t);
+      }
+      if (!reduz) requestAnimationFrame(quadro);
+    }
+    addEventListener('pointermove', e => { px = e.clientX / innerWidth - .5; py = e.clientY / innerHeight - .5; }, { passive: true });
+    addEventListener('resize', medir);
+    medir(); quadro();
+  })();
+
+  /* ---------- texto que se "decodifica" ---------- */
+  function decodificar(el, final, ms = 900) {
+    if (reduz) { el.textContent = final; return; }
+    const sinais = '!<>-_/[]{}=+*^?#01';
+    const t0 = performance.now();
+    (function q(t) {
+      const prog = Math.min(1, (t - t0) / ms);
+      const fixos = Math.floor(prog * final.length);
+      el.textContent = final.slice(0, fixos) + [...final.slice(fixos)].map(c => c === ' ' ? ' ' : sinais[Math.random() * sinais.length | 0]).join('');
+      if (prog < 1) requestAnimationFrame(q);
+    })(t0);
+  }
+
+  /* ---------- terminal digitando ---------- */
+  function digitar(linhas, depois) {
+    let i = 0;
+    (function prox() {
+      if (i >= linhas.length) { depois && depois(); return; }
+      const [id, txt, cls] = linhas[i++], el = $(id);
+      if (cls) el.classList.add(cls);
+      let k = 0;
+      const t = setInterval(() => {
+        el.textContent = txt.slice(0, ++k);
+        if (k >= txt.length) { clearInterval(t); setTimeout(prox, 180); }
+      }, 20);
+    })();
+  }
+
+  /* ---------- entrada da arvore: geracao por geracao ---------- */
+  function desenharLinhas(ger, atraso) {
+    const ids = pessoas.filter(p => p.ger === ger).map(p => p.id);
+    svg.querySelectorAll('path.base').forEach(p => {
+      if (!ids.includes(p.dataset.para)) return;
+      const L = p.getTotalLength();
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+      p.getBoundingClientRect();
+      p.style.transition = `stroke-dashoffset .9s ease ${atraso}ms`;
+      p.style.strokeDashoffset = 0;
+      setTimeout(() => { p.style.strokeDasharray = ''; p.style.strokeDashoffset = ''; p.style.transition = ''; }, atraso + 1000);
+    });
+  }
+  function entrar(ger, atraso) {
+    setTimeout(() => {
+      document.querySelector(`.geracao[data-ger="${ger}"]`).classList.add('entrou');
+      document.querySelectorAll(`.no[data-ger="${ger}"]`).forEach((n, i) => setTimeout(() => n.classList.add('entrou'), i * 140));
+    }, atraso);
+  }
+  function revelarArvore() {
+    desenhar();
+    if (reduz) {
+      document.querySelectorAll('.no,.geracao').forEach(n => n.classList.add('entrou'));
+      arvore.classList.add('pronta');
+      return;
+    }
+    /* esconde as linhas ate a vez de cada geracao */
+    svg.querySelectorAll('path.base').forEach(p => {
+      const L = p.getTotalLength();
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L;
+    });
+    entrar(1, 0);
+    desenharLinhas(2, 700);
+    entrar(2, 1300);
+    desenharLinhas(3, 1900);
+    entrar(3, 2600);
+    setTimeout(() => arvore.classList.add('pronta'), 3300);
+  }
+
+  /* ---------- boot ---------- */
+  function iniciar() {
+    const boot = $('boot');
+    let acabou = false;
+    const terminar = () => {
+      if (acabou) return;
+      acabou = true;
+      boot.classList.add('fim');
+      decodificar($('tituloVerde'), 'Genealógica');
+      digitar([
+        ['l1', '> carregando árvore genealógica...'],
+        ['l2', '> 8 registros encontrados em 3 gerações'],
+        ['l3', '> pronto. jogador 1: Davi Felipe', 'ok'],
+      ], () => $('l3').insertAdjacentHTML('beforeend', ' <span class="cursor-txt"></span>'));
+      setTimeout(revelarArvore, 350);
+    };
+    if (reduz) {
+      $('l1').textContent = '> carregando árvore genealógica...';
+      $('l2').textContent = '> 8 registros encontrados em 3 gerações';
+      $('l3').textContent = '> pronto. jogador 1: Davi Felipe'; $('l3').classList.add('ok');
+      revelarArvore();
+      return;
+    }
+    addEventListener('keydown', terminar, { once: true });
+    boot.addEventListener('click', terminar);
+    const msgs = [['b1', '> iniciando DAVI_OS...'], ['b2', '> lendo registros da família'], ['b3', '> montando 3 gerações']];
+    msgs.forEach(([id, t], i) => setTimeout(() => { $(id).textContent = t; }, i * 380));
+    let v = 0;
+    const barra = setInterval(() => {
+      v = Math.min(100, v + 4 + Math.random() * 9);
+      $('bBarra').style.width = v + '%';
+      if (v >= 100) { clearInterval(barra); setTimeout(terminar, 250); }
+    }, 70);
+  }
+
+  let espera;
+  addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(desenhar, 120); });
+  /* espera a fonte pixel (no maximo 1 s) para medir os cartoes no tamanho final */
+  let comecou = false;
+  const comecar = () => { if (!comecou) { comecou = true; iniciar(); } };
+  (document.fonts?.ready || Promise.resolve()).then(comecar);
+  setTimeout(comecar, 1000);
+})();
+</script>
+</body>
+</html>
