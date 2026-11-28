@@ -25,7 +25,7 @@ de jogo e terminal do meu portfólio.
 - **As gerações aparecem uma de cada vez**, e as linhas entre pais e filhos se desenham na tela,
   com "pacotes de dados" correndo dos pais para os filhos
 - **Cursor personalizado:** uma mira que trava em volta do cartão quando o mouse passa por cima
-- **Cartões com efeito 3D**, luz que segue o mouse e um ícone em pixel art para cada profissão
+- **Cartões discretos e do mesmo tamanho**, com leve efeito 3D e uma luz que segue o mouse
 - **Ficha de personagem:** clicar em alguém abre a ficha, com geração, lado da família,
   profissão e a **rota até mim** acesa em verde na árvore
 - **Barra de exploração:** ao abrir as 8 fichas, aparece a conquista "Árvore completa"

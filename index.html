@@ -92,7 +92,7 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 .hud b{color:var(--text);font-weight:600}
 
 /* ---------- a arvore ---------- */
-.arvore{position:relative;display:grid;grid-template-columns:repeat(4,1fr);column-gap:clamp(12px,2.2vw,26px);row-gap:clamp(70px,9vw,104px);
+.arvore{--gap:clamp(12px,2.2vw,24px);position:relative;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--gap);row-gap:clamp(70px,9vw,104px);
   grid-template-areas:
     "cira jorge diogo francisca"
     "mae mae pai pai"
@@ -114,9 +114,9 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 .geracao b{color:var(--green);font-weight:400}
 
 /* ---------- cartao de cada personagem ---------- */
-.no{position:relative;z-index:1;align-self:start;perspective:900px;scroll-margin-top:84px}
+.no{position:relative;z-index:1;align-self:stretch;perspective:900px;scroll-margin-top:84px}
 .no .card{position:relative;display:block;width:100%;text-align:center;background:linear-gradient(180deg,rgba(27,33,37,.96),rgba(21,26,29,.96));
-  border:1px solid var(--line);border-radius:var(--r);padding:18px 14px 16px;overflow:hidden;
+  border:1px solid var(--line);border-radius:12px;padding:14px 14px 16px;overflow:hidden;height:100%;
   transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transform-style:preserve-3d;
   transition:transform .2s ease-out,border-color .3s,box-shadow .3s,opacity .35s}
 /* luz que acompanha o mouse */
@@ -125,39 +125,32 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 /* faixa de varredura no hover */
 .no .card::after{content:"";position:absolute;left:0;right:0;top:-40%;height:40%;pointer-events:none;opacity:0;
   background:linear-gradient(180deg,transparent,rgba(74,222,128,.10),transparent)}
-.no .card:hover,.no.ativo .card{--ty:-5px;border-color:var(--accent);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.no .card:hover,.no.ativo .card{--ty:-3px;border-color:var(--accent);box-shadow:0 10px 26px rgba(0,0,0,.35)}
 .no .card:hover::before,.no.ativo .card::before{opacity:1}
 .no .card:hover::after{opacity:1;animation:varre 1.1s var(--ease)}
 .no.ativo .card{border-color:var(--green);box-shadow:0 0 0 1px rgba(74,222,128,.35),0 18px 44px rgba(0,0,0,.5)}
 .arvore.focando .no:not(.na-rota) .card{opacity:.32}
 
-.no .topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.no .topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;min-height:18px}
 .lv{font-family:var(--pixel);font-size:.6rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
 .selo{font-family:var(--pixel);font-size:.6rem;padding:2px 6px;border-radius:4px;border:1px solid currentColor;color:var(--accent)}
-.retrato{width:64px;height:64px;margin:0 auto 12px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;
-  background:radial-gradient(circle at 50% 40%,var(--bg3),var(--bg2));color:var(--accent);transition:transform .3s var(--ease),border-color .3s}
-.retrato svg{width:40px;height:40px;shape-rendering:crispEdges;overflow:visible}
-.retrato .a{fill:currentColor}
-.retrato .b{fill:var(--green)}
-.no .card:hover .retrato{transform:translateZ(30px) scale(1.06);border-color:var(--accent)}
 .papel{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.no .nome{display:block;font-family:var(--pixel);font-weight:400;font-size:clamp(.92rem,1.6vw,1.12rem);margin:7px 0 6px;line-height:1.25}
-.prof{display:block;font-size:.84rem;color:var(--accent);line-height:1.35}
+.no .nome{display:block;font-family:var(--pixel);font-weight:400;font-size:clamp(.82rem,1.3vw,.96rem);margin:6px 0 5px;line-height:1.3}
+.prof{display:block;font-size:.8rem;color:var(--muted);line-height:1.4}
 .abrir{display:block;margin-top:12px;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.06em;transition:color .2s}
 .no .card:hover .abrir{color:var(--green)}
 .no.visto .card .lv{border-color:rgba(74,222,128,.5);color:var(--green)}
 
 /* o jogador 1 (eu) */
-.no.eu .card{border-color:var(--green);box-shadow:0 0 0 1px rgba(74,222,128,.25),0 0 34px rgba(74,222,128,.14)}
+.no.eu .card{border-color:rgba(74,222,128,.6);box-shadow:0 0 22px rgba(74,222,128,.08)}
 .no.eu .nome{color:var(--green)}
 .no.eu .selo{color:var(--green)}
-.no.eu .retrato{border-color:rgba(74,222,128,.5);color:var(--green)}
-.no.eu.entrou .card{animation:brilho 2.6s ease-in-out 2}
+.no.eu .no.eu.entrou .card{animation:brilho 2.6s ease-in-out 1}
 
 /* posicoes na grade */
 #cira{grid-area:cira}#jorge{grid-area:jorge}#diogo{grid-area:diogo}#francisca{grid-area:francisca}
-#mae{grid-area:mae;width:min(100%,290px);justify-self:center}
-#pai{grid-area:pai;width:min(100%,290px);justify-self:center}
+#mae{grid-area:mae;width:calc(50% - var(--gap) / 2);justify-self:center}
+#pai{grid-area:pai;width:calc(50% - var(--gap) / 2);justify-self:center}
 #gabriel{grid-area:gabriel}#davi{grid-area:davi}
 
 /* ---------- entrada: o cartao "materializa" ---------- */
@@ -177,8 +170,6 @@ h1 .verde{color:var(--green);text-shadow:0 0 24px rgba(74,222,128,.35)}
 .f-fechar:hover{border-color:var(--accent);color:var(--text)}
 .f-corpo{padding:22px 18px 24px;overflow-y:auto}
 .f-cab{display:flex;gap:16px;align-items:center;margin-bottom:20px}
-.f-cab .retrato{width:84px;height:84px;margin:0;flex:none}
-.f-cab .retrato svg{width:54px;height:54px}
 .f-cab h2{font-family:var(--pixel);font-weight:400;font-size:1.25rem;line-height:1.2;margin:6px 0 4px}
 .f-cab .prof{font-size:.9rem}
 .f-dados{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:20px}
@@ -235,7 +226,7 @@ html.cur,html.cur *{cursor:none!important}
   0%{opacity:0;transform:translateY(16px) scale(.96);filter:brightness(2.2) saturate(0);clip-path:inset(0 0 100% 0)}
   60%{filter:brightness(1.3) saturate(.6);clip-path:inset(0 0 0 0)}
   100%{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}}
-@keyframes brilho{0%,100%{box-shadow:0 0 0 1px rgba(74,222,128,.25),0 0 34px rgba(74,222,128,.14)}50%{box-shadow:0 0 0 1px rgba(74,222,128,.7),0 0 60px rgba(74,222,128,.38)}}
+@keyframes brilho{0%,100%{box-shadow:0 0 22px rgba(74,222,128,.08)}50%{box-shadow:0 0 36px rgba(74,222,128,.25)}}
 
 /* ---------- celular: cada lado da familia em bloco, ficha embaixo ---------- */
 @media (max-width:700px){
@@ -246,9 +237,7 @@ html.cur,html.cur *{cursor:none!important}
       "diogo francisca"
       "pai pai"
       "gabriel davi"}
-  .no .card{padding:14px 10px 14px}
-  .retrato{width:54px;height:54px}
-  .retrato svg{width:34px;height:34px}
+  .no .card{padding:12px 10px 14px}
   .xp .rot{display:none}
   .geracao{display:none}
   .voltar span{display:none}
@@ -329,7 +318,6 @@ html.cur,html.cur *{cursor:none!important}
   <div class="f-topo"><span id="fGer">FICHA</span><button class="f-fechar" id="fFechar" aria-label="Fechar ficha">✕</button></div>
   <div class="f-corpo">
     <div class="f-cab">
-      <div class="retrato" id="fRetrato"></div>
       <div><p class="papel" id="fPapel"></p><h2 id="fNome"></h2><p class="prof" id="fProf"></p></div>
     </div>
     <dl class="f-dados" id="fDados"></dl>
@@ -360,36 +348,16 @@ html.cur,html.cur *{cursor:none!important}
   const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const $ = id => document.getElementById(id);
 
-  /* ---------- icones em pixel art (10 colunas): # = cor do cartao, @ = verde ---------- */
-  const ICONES = {
-    paleta: ['..######..','.#......#.','#.@..@...#','#........#','#.@...##.#','#....#..#.','#.@..#.#..','.#....#...','..####....'],
-    escudo: ['##########','#........#','#...@@...#','#..@@@@..#','#...@@...#','#........#','.#......#.','..#....#..','...####...'],
-    fabrica: ['#.........','#.#.......','#.#..#..#.','###.##.##.','##########','#@@#@@#@@#','##########','#@@#@@#@@#','##########'],
-    governo: ['....##....','..##..##..','##########','.#.#..#.#.','.#.#..#.#.','.#.#..#.#.','.#.#..#.#.','##########','##########'],
-    distintivo: ['....@@....','....@@....','@@@@@@@@@@','.@@@@@@@@.','..@@@@@@..','..@@@@@@..','.@@@..@@@.','.@@....@@.','@@......@@'],
-    caminhao: ['..........','######....','#....#....','#....###..','#....#..#.','#....#..##','##########','.@@....@@.','.@@....@@.'],
-    engrenagem: ['...#..#...','..######..','.##....##.','##..@@..##','.#.@..@.#.','.#.@..@.#.','##..@@..##','.##....##.','..######..','...#..#...'],
-    terminal: ['##########','#........#','#.@......#','#..@.....#','#.@..@@@.#','#........#','##########','....##....','..######..'],
-  };
-  function icone(nome) {
-    const g = ICONES[nome], h = g.length;
-    let r = '';
-    g.forEach((linha, y) => [...linha].forEach((c, x) => {
-      if (c !== '.') r += `<rect x="${x}" y="${y + (10 - h) / 2}" width="1.02" height="1.02" class="${c === '@' ? 'b' : 'a'}"/>`;
-    }));
-    return `<svg viewBox="0 0 10 10" aria-hidden="true">${r}</svg>`;
-  }
-
   /* ---------- a familia (nomes e profissoes informados pelo Davi) ---------- */
   const pessoas = [
-    { id: 'cira',      ger: 1, lado: 'Materno', papel: 'Avó materna', nome: 'Vó Cira',       prof: 'Artista visual',              icone: 'paleta' },
-    { id: 'jorge',     ger: 1, lado: 'Materno', papel: 'Avô materno', nome: 'Vô Jorge',      prof: 'Chefe de segurança · BMG',    icone: 'escudo' },
-    { id: 'diogo',     ger: 1, lado: 'Paterno', papel: 'Avô paterno', nome: 'Vô Diogo',      prof: 'Trabalhava nas fábricas',     icone: 'fabrica' },
-    { id: 'francisca', ger: 1, lado: 'Paterno', papel: 'Avó paterna', nome: 'Vó Francisca',  prof: 'Trabalhava para o estado',    icone: 'governo' },
-    { id: 'mae',       ger: 2, lado: 'Materno', papel: 'Mãe',         nome: 'Mãe Cibelle',   prof: 'Policial civil',              icone: 'distintivo', selo: 'P2', seloTitulo: 'A Player 2 da minha capa do álbum' },
-    { id: 'pai',       ger: 2, lado: 'Paterno', papel: 'Pai',         nome: 'Pai Bruno',     prof: 'Caminhoneiro',                icone: 'caminhao' },
-    { id: 'gabriel',   ger: 3, lado: '—',       papel: 'Irmão',       nome: 'Gabriel Felipe', prof: 'Técnico em mecatrônica',     icone: 'engrenagem' },
-    { id: 'davi',      ger: 3, lado: '—',       papel: 'Eu',          nome: 'Davi Felipe',   prof: 'Estudante de Técnico em Informática', icone: 'terminal', selo: 'P1', seloTitulo: 'Jogador 1: eu' },
+    { id: 'cira',      ger: 1, lado: 'Materno', papel: 'Avó materna', nome: 'Vó Cira',       prof: 'Artista visual' },
+    { id: 'jorge',     ger: 1, lado: 'Materno', papel: 'Avô materno', nome: 'Vô Jorge',      prof: 'Chefe de segurança · BMG' },
+    { id: 'diogo',     ger: 1, lado: 'Paterno', papel: 'Avô paterno', nome: 'Vô Diogo',      prof: 'Trabalhava nas fábricas' },
+    { id: 'francisca', ger: 1, lado: 'Paterno', papel: 'Avó paterna', nome: 'Vó Francisca',  prof: 'Trabalhava para o estado' },
+    { id: 'mae',       ger: 2, lado: 'Materno', papel: 'Mãe',         nome: 'Mãe Cibelle',   prof: 'Policial civil', selo: 'P2', seloTitulo: 'A Player 2 da minha capa do álbum' },
+    { id: 'pai',       ger: 2, lado: 'Paterno', papel: 'Pai',         nome: 'Pai Bruno',     prof: 'Caminhoneiro' },
+    { id: 'gabriel',   ger: 3, lado: '—',       papel: 'Irmão',       nome: 'Gabriel Felipe', prof: 'Técnico em mecatrônica' },
+    { id: 'davi',      ger: 3, lado: '—',       papel: 'Eu',          nome: 'Davi Felipe',   prof: 'Estudante de Técnico em Informática', selo: 'P1', seloTitulo: 'Jogador 1: eu' },
   ];
   const porId = Object.fromEntries(pessoas.map(p => [p.id, p]));
   const GERACAO = { 1: 'Avós', 2: 'Pais', 3: 'Filhos' };
@@ -416,11 +384,9 @@ html.cur,html.cur *{cursor:none!important}
     el.innerHTML = `
       <button class="card" type="button" aria-label="Abrir ficha de ${p.nome}, ${p.papel.toLowerCase()}, ${p.prof}">
         <span class="topo"><span class="lv">LV.0${p.ger}</span>${p.selo ? `<span class="selo" title="${p.seloTitulo}">${p.selo}</span>` : ''}</span>
-        <span class="retrato">${icone(p.icone)}</span>
         <span class="papel">${p.papel}</span>
         <span class="nome" role="heading" aria-level="3">${p.nome}</span>
         <span class="prof">${p.prof}</span>
-        <span class="abrir">[ ver ficha ]</span>
       </button>`;
     arvore.appendChild(el);
   });
@@ -545,8 +511,6 @@ html.cur,html.cur *{cursor:none!important}
     const p = porId[id];
     ativo = id;
     $('fGer').textContent = `FICHA · GEN.0${p.ger} · ${GERACAO[p.ger].toUpperCase()}`;
-    $('fRetrato').innerHTML = icone(p.icone);
-    $('fRetrato').style.color = id === 'davi' ? 'var(--green)' : '';
     $('fPapel').textContent = p.papel;
     $('fNome').textContent = p.nome;
     $('fProf').textContent = p.prof;
