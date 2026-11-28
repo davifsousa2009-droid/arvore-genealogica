@@ -32,42 +32,6 @@ e fiz os pedidos abaixo, nesta ordem, do jeito que escrevi:
    A IA usou o modelo de pergunta da aula para cada profissão (como mudou nos últimos 20 anos
    e o que a IA deve mudar nos próximos 10).
 
-### Como eu escreveria esses prompts hoje
-
-Meus pedidos funcionaram, mas foram vagos ("melhore muito", "tematização correta"), e por isso
-precisei de várias rodadas. Reescritos de forma profissional, ficariam assim:
-
-1. **Página da árvore**
-   > Crie uma página única (`index.html`, com HTML, CSS e JavaScript, sem bibliotecas externas)
-   > com a minha árvore genealógica em três gerações: avós, pais, e eu com meu irmão. Cada pessoa
-   > deve aparecer num cartão com papel na família, nome e profissão, conforme a imagem anexada.
-   > Use a mesma identidade visual do meu portfólio: fundo grafite, fonte pixel e verde de
-   > terminal. Destaque só o meu cartão. As gerações devem aparecer uma de cada vez, com as
-   > linhas entre pais e filhos se desenhando. A página precisa funcionar em celular de 360 px e
-   > desligar as animações para quem ativou "reduzir movimento".
-
-2. **Experiência de navegação**
-   > Melhore a experiência de quem vai avaliar a página: adicione um cursor personalizado igual
-   > ao do meu portfólio, que trave em volta do cartão quando o mouse passar por cima. Ao clicar
-   > em uma pessoa, abra uma ficha com geração, lado da família, profissão e o caminho na árvore
-   > até mim. Mostre quantas pessoas a pessoa já explorou. Mantenha o desempenho leve e a
-   > navegação possível também pelo teclado.
-
-3. **Ajuste visual**
-   > Deixe os cartões mais discretos: retire os ícones, reduza o tamanho do texto e use a mesma
-   > largura e altura para todos os cartões de uma geração, incluindo os da mãe e do pai.
-
-4. **Pesquisa**
-   > Para as três profissões principais da minha árvore (policial civil, caminhoneiro e técnico
-   > em mecatrônica), responda: como a profissão mudou no Brasil nos últimos 20 anos, e que
-   > mudanças a inteligência artificial deve trazer nos próximos 10? Faça também um resumo curto
-   > para as outras profissões da família. Responda em tópicos curtos, indique a fonte de cada
-   > informação com o link e prefira sites do governo, de conselhos profissionais e reportagens
-   > com data.
-
-A diferença é que essas versões dizem o formato, o conteúdo, o estilo e as regras da
-atividade logo no primeiro pedido, sem a IA precisar adivinhar.
-
 
 ## O que a IA errou
 
