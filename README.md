@@ -19,6 +19,12 @@ de jogo e terminal do meu portfólio.
 | 3 · Filhos | Gabriel Felipe (irmão) | Técnico em mecatrônica |
 | 3 · Filhos | Davi Felipe (eu) | Estudante de Técnico em Informática |
 
+## Imagem da árvore
+
+![Árvore genealógica do Davi Felipe em três gerações: Vó Cira (artista visual) e Vô Jorge (chefe de segurança) são os pais da Mãe Cibelle (policial civil); Vô Diogo (trabalhava nas fábricas) e Vó Francisca (trabalhava para o estado) são os pais do Pai Bruno (caminhoneiro); Cibelle e Bruno são os pais de Gabriel Felipe (técnico em mecatrônica) e Davi Felipe (estudante).](arvore.png)
+
+[arvore.png](arvore.png), em 1920 × 1080 px.
+
 ## Pesquisa
 
 [pesquisa.md](pesquisa.md): como as profissões da minha família mudaram nos últimos 20 anos
