@@ -24,6 +24,10 @@ de jogo e terminal do meu portfólio.
 [pesquisa.md](pesquisa.md): como as profissões da minha família mudaram nos últimos 20 anos
 e o que a inteligência artificial deve mudar nelas nos próximos 10, com fontes checadas.
 
+## Processo
+
+[PROCESSO.md](PROCESSO.md): o que eu pedi à IA, o que ela devolveu, o que eu mudei e o que ela errou.
+
 ## A página
 
 - **Tela de boot** e um terminal que "carrega" a família, no estilo do meu portfólio
