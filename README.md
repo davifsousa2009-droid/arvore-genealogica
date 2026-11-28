@@ -19,6 +19,11 @@ de jogo e terminal do meu portfólio.
 | 3 · Filhos | Gabriel Felipe (irmão) | Técnico em mecatrônica |
 | 3 · Filhos | Davi Felipe (eu) | Estudante de Técnico em Informática |
 
+## Pesquisa
+
+[pesquisa.md](pesquisa.md): como as profissões da minha família mudaram nos últimos 20 anos
+e o que a inteligência artificial deve mudar nelas nos próximos 10, com fontes checadas.
+
 ## A página
 
 - **Tela de boot** e um terminal que "carrega" a família, no estilo do meu portfólio
