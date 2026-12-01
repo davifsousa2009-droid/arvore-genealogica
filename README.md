@@ -5,9 +5,8 @@ Faz parte do meu [portfólio](https://github.com/davifsousa2009-droid/portfolio)
 
 🔗 **Página publicada:** https://davifsousa2009-droid.github.io/arvore-genealogica/
 
-Minha família em três gerações, com a profissão de cada pessoa, no clima de um jogo de
-plataforma dos anos 80: céu azul com nuvens em pixel, chão de grama e terra, moedas e uma
-cor para cada geração. A minha carta é a dourada.
+Minha família em três gerações, com a profissão de cada pessoa, no mesmo estilo
+de jogo e terminal do meu portfólio.
 
 | Geração | Quem | Profissão |
 |---------|------|-----------|
@@ -37,13 +36,14 @@ e o que a inteligência artificial deve mudar nelas nos próximos 10, com fontes
 
 ## A página
 
-- **Tela de início** com "PRESS START" e um terminal que "carrega" a família
-- **Moedas:** cada ficha aberta pela primeira vez solta uma moeda (+1); juntando as 8, aparece uma conquista
-- **Easter egg:** um herói em pixel art (desenho original) corre pelo chão; clique nele para ele pular
+- **Tela de boot** e um terminal que "carrega" a família, no estilo do meu portfólio
 - **As gerações aparecem uma de cada vez**, e as linhas entre pais e filhos se desenham na tela,
   com "pacotes de dados" correndo dos pais para os filhos
 - **Cursor personalizado:** uma mira que trava em volta do cartão quando o mouse passa por cima
 - **Cartões discretos e do mesmo tamanho**, com leve efeito 3D e uma luz que segue o mouse
+- **Apresentar a família:** um botão faz o tour sozinho, abrindo as fichas uma por uma, dos avós
+  até mim, com uma barra de tempo. Qualquer clique ou tecla interrompe
+- **Prévia da rota:** ao passar o mouse sobre alguém, a ligação dessa pessoa até mim acende de leve
 - **Ficha de personagem:** clicar em alguém abre a ficha, com geração, lado da família,
   profissão e a **rota até mim** acesa em verde na árvore
 - **Barra de exploração:** ao abrir as 8 fichas, aparece a conquista "Árvore completa"
