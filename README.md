@@ -5,8 +5,9 @@ Faz parte do meu [portfólio](https://github.com/davifsousa2009-droid/portfolio)
 
 🔗 **Página publicada:** https://davifsousa2009-droid.github.io/arvore-genealogica/
 
-Minha família em três gerações, com a profissão de cada pessoa, no visual de um jogo de
-cartas retrô: fundo creme, uma cor para cada geração e a minha carta em dourado.
+Minha família em três gerações, com a profissão de cada pessoa, no clima de um jogo de
+plataforma dos anos 80: céu azul com nuvens em pixel, chão de grama e terra, moedas e uma
+cor para cada geração. A minha carta é a dourada.
 
 | Geração | Quem | Profissão |
 |---------|------|-----------|
@@ -36,7 +37,9 @@ e o que a inteligência artificial deve mudar nelas nos próximos 10, com fontes
 
 ## A página
 
-- **Tela de boot** com "PRESS START" e um terminal que "carrega" a família
+- **Tela de início** com "PRESS START" e um terminal que "carrega" a família
+- **Moedas:** cada ficha aberta pela primeira vez solta uma moeda (+1); juntando as 8, aparece uma conquista
+- **Easter egg:** um herói em pixel art (desenho original) corre pelo chão; clique nele para ele pular
 - **As gerações aparecem uma de cada vez**, e as linhas entre pais e filhos se desenham na tela,
   com "pacotes de dados" correndo dos pais para os filhos
 - **Cursor personalizado:** uma mira que trava em volta do cartão quando o mouse passa por cima
